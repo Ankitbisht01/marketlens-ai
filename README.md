@@ -23,7 +23,7 @@ flowchart LR
 
 ## Data
 
-489 trading days from January 2025, about 1.6 million Bronze rows and 1.24 million Silver rows.
+490 trading days from January 2025, about 1.6 million Bronze rows and 1.24 million Silver rows.
 
 ## How to run
 
@@ -38,7 +38,7 @@ Check NSE's terms of use before downloading or publishing data.
 
 - Prices are not adjusted for splits or other corporate actions.
 - The Nifty 50 flag reflects current constituents, not historical membership.
-- Files are downloaded and uploaded manually.
+- iles are downloaded and uploaded manually; the job starts automatically on file arrival.
 
 ## Roadmap
 
