@@ -1,6 +1,6 @@
 # marketlens-ai
 
-An Indian stock market lakehouse built with PySpark and Delta Lake on Databricks Free Edition. A RAG-based research assistant is planned.
+An Indian stock market lakehouse built with PySpark and Delta Lake on Databricks Free Edition. A RAG-based research assistant is planned.(In progress)
 
 ## Architecture
 
